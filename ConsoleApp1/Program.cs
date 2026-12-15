@@ -6,6 +6,7 @@
         {
             Console.WriteLine("Hello, World!");
             Console.WriteLine("This is a simple console application.");
+            Console.WriteLine("You can add more functionality here."); //TESTTTTTTTTTT
         }
     }
 }
